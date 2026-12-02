@@ -98,7 +98,7 @@ body{font-family:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif}
 <div id="libraryTab" hidden><nav id="breadcrumbs" class="breadcrumbs" aria-label="Pad door lesstof"></nav><div id="libraryScreen"></div></div>
 <div id="activitiesTab" hidden><div class="page-head"><div><h2>Studieactiviteiten</h2><p>Bekijk de bewaarde rondes met gegeven antwoorden.</p></div></div><section class="panel"><div class="section-heading"><div><div class="eyebrow">Wat is er gedaan?</div><h2>Studieactiviteiten en antwoordhistorie</h2><p class="muted">Oefenen, kenniscontroles, herhaling en proeftoetsen met de bijbehorende score.</p></div></div><div class="control-row"><label for="historyStage">Paragraaf</label><select id="historyStage"><option value="0">Alle paragrafen</option></select><label for="historyType">Activiteit</label><select id="historyType"><option value="all">Alle activiteiten</option><option value="practice">Oefenrondes</option><option value="test">Proeftoetsen</option><option value="review-test">Herhaling</option><option value="knowledge">Kenniscontrole</option></select></div><div id="activities" class="activity-list"></div><button id="moreHistory" class="btn btn-light" type="button" hidden>Meer rondes laden</button><p id="historyStatus" class="small muted" role="status"></p><div id="activitiesEmpty" class="empty" hidden>Nog geen opgeslagen studieactiviteiten.</div></section></div>
 <div id="mistakesTab" hidden><section class="panel"><div class="section-heading"><div><div class="eyebrow">Leren van fouten</div><h2>Fout beantwoorde vragen</h2><p class="muted">Recente antwoorden, het juiste antwoord en de uitleg uit de app. Een eerdere fout kan later alsnog goed zijn beantwoord.</p></div></div><div id="mistakes" class="mistake-list"></div><div id="mistakesEmpty" class="empty" hidden>In de recente opgeslagen rondes staan geen fout beantwoorde vragen.</div></section></div>
-<div id="settingsTabContent" hidden><section class="panel"><div class="eyebrow">Voor dit leerprofiel</div><h2>Leerinstellingen</h2><p class="muted">Deze keuzes gelden alleen voor het geselecteerde gekoppelde profiel.</p><div class="settings-grid"><div class="setting"><label><input id="theory" type="checkbox">Theorie verplicht vóór oefenen</label></div><div class="setting"><label><input id="practiceTest" type="checkbox">Oefenvragen afronden vóór proeftoets</label></div><div class="setting"><label><input id="practiceTerms" type="checkbox">Oefenvragen afronden vóór begrippen</label></div></div><div class="settings-actions"><button class="btn" id="saveSettings" type="button">Instellingen opslaan</button><button class="btn btn-light" id="unlockOne" type="button">Eén proeftoets toestaan</button><button class="btn btn-light" id="unlockDay" type="button">24 uur ontgrendelen</button><button class="btn btn-text" id="resetSettings" type="button">Beperkingen herstellen</button></div><p id="settingsStatus" class="small muted" role="status" aria-live="polite" style="margin:12px 0 0"></p></section><section class="panel"><h2>Paardenbiologie vrijgeven</h2><p class="muted">Vink per hoofdstuk aan wat dit leerprofiel mag openen.</p><div id="bonusSettings" class="settings-grid"></div><div class="settings-actions"><button class="btn" id="saveBonusAccess" type="button">Vrijgave opslaan</button></div><p id="bonusSettingsStatus" class="small muted" role="status" aria-live="polite"></p></section></div>
+<div id="settingsTabContent" hidden><section class="panel"><div class="eyebrow">Voor dit leerprofiel</div><h2>Leerinstellingen</h2><p class="muted">Deze keuzes gelden alleen voor het geselecteerde gekoppelde profiel.</p><div class="settings-grid"><div class="setting"><label><input id="theory" type="checkbox">Theorie verplicht vóór oefenen</label></div><div class="setting"><label><input id="practiceTest" type="checkbox">Oefenvragen afronden vóór proeftoets</label></div><div class="setting"><label><input id="practiceTerms" type="checkbox">Oefenvragen afronden vóór begrippen</label></div></div><div class="settings-actions"><button class="btn" id="saveSettings" type="button">Instellingen opslaan</button><button class="btn btn-light" id="unlockOne" type="button">Eén proeftoets toestaan</button><button class="btn btn-light" id="unlockDay" type="button">24 uur ontgrendelen</button><button class="btn btn-text" id="resetSettings" type="button">Beperkingen herstellen</button></div><p id="settingsStatus" class="small muted" role="status" aria-live="polite" style="margin:12px 0 0"></p></section></div>
 </div></section></main><footer>Je ziet alleen leerprofielen waarvoor je zelf toegang hebt. Een voorbeeldweergave bevat geen echte leerlinggegevens.</footer>
 <script>
 "use strict";
@@ -125,28 +125,9 @@ function showPanel(id){if(!SUMMARY_KEYS.includes(id))return;historyRequest++;det
 function renderProfiles(){$("profileAddPanel").hidden=demoMode||shareMode||!parentToken;const host=$("profiles");clear(host);profiles.forEach(profile=>{const b=make("button","profile-card");b.type="button";b.setAttribute("aria-label","Bekijk resultaten van "+(profile.displayName||"leerprofiel"));const avatar=make("span","avatar",(profile.displayName||"L").trim().slice(0,1).toUpperCase());const meta=make("span","profile-meta");meta.append(make("span","profile-title",profile.displayName||"Leerlingprofiel"));meta.append(make("span","profile-email",profile.email||"E-mailadres niet beschikbaar"));meta.append(make("span","profile-kind",(profile.kind==="self"?"Eigen voortgang":"Gekoppeld leerprofiel")+" · account …"+String(profile.userId||"").slice(-6).toUpperCase()));const open=make("span","profile-open","Bekijk resultaten");b.append(avatar,meta,open);host.append(b)})}
 async function selectProfile(profile){setStatus("Voortgang ophalen…");const id=++profileRequest;try{const data=await request({action:"parentProfile",studentUserId:profile.userId},true);if(id!==profileRequest)return;currentProfile=profile;currentData=data;demoMode=false;shareMode=false;renderDashboard(currentData,profile);$("profilePanel").hidden=true;$("dashboard").hidden=false;$("demoBanner").hidden=true;$("viewStatus").innerHTML='<span class="online-dot"></span><span>Ingelogd · actuele voortgang</span>';setStatus("")}catch(e){setStatus(e.message,true)}}
 function hasProgress(p){return Number(p.completedGoals)>0||Number(p.sessionCount)>0||Number(p.studyMilliseconds)>0||((p.sessions||[]).length>0)||((p.mistakes||[]).length>0)}
-const BONUS_CHAPTERS=[["06","De bouw van het paard"],["07","Skelet en spieren"],["08","Organen van het paard"],["09","Voeding en spijsvertering"],["10","Ademhaling en bloedsomloop"],["11","Zintuigen en gedrag"],["12","Voortplanting en ontwikkeling"],["13","Vacht en erfelijkheid"],["14","Gezondheid en verzorging"],["15","Evolutie en paardenrassen"]];
-function renderBonusSettings(chapters,canManage){
-  const unlocked=new Set(Array.isArray(chapters)?chapters:[]);
-  const choices=BONUS_CHAPTERS.map(([id,title],index)=>{
-    const row=document.createElement("div");
-    row.className="setting";
-    const option=document.createElement("label");
-    const input=document.createElement("input");
-    input.type="checkbox";
-    input.value=id;
-    input.checked=unlocked.has(id);
-    input.disabled=!canManage;
-    option.append(input," "+String(index+1).padStart(2,"0")+" "+title);
-    row.append(option);
-    return row;
-  });
-  $("bonusSettings").replaceChildren(...choices);
-  $("saveBonusAccess").disabled=!canManage;
-}
 function renderDashboard(data,profile){const p=data.summary||data;currentData=data;put("profileName",profile.displayName||"Leervoortgang");put("profileKind",profile.kind==="self"?"Eigen voortgang":profile.kind==="shared"?"Gedeelde inzage":"Leerprofiel");put("profileSubtitle",profile.kind==="self"?"Jouw persoonlijke oefen- en leerresultaten.":profile.kind==="shared"?"Alleen-lezen overzicht via een persoonlijke toegangscode.":"Resultaten van een profiel dat aan jouw account is gekoppeld.");
 const has=hasProgress(p);put("done",has?p.completedGoals:"Nog geen gegevens");put("tests",has?p.sessionCount:"Nog geen gegevens");put("knowledge",has?p.knowledgeControls:"Nog geen gegevens");const scored=(p.sessions||[]).filter(x=>Number(x.total)>0);put("avg",p.overallTotal>0?Math.round(p.overallGood/p.overallTotal*100)+"%":p.detailsVersion?"—":scored.length?Math.round(scored.reduce((a,x)=>a+x.score/x.total,0)/scored.length*100)+"%":has?"—":"Nog geen gegevens");put("historyCoverage",p.detailsVersion?(p.historyMissing?p.historyStored+" volledig bewaarde rondes; "+p.historyMissing+" oudere rondes alleen in de totalen.":p.historyStored+" volledig bewaarde rondes."):"Dit overzicht toont de gegevens die nu beschikbaar zijn.");put("activePractice",p.activePractice?"Onafgeronde oefenronde: "+partInfo(p.activePractice.stage).name+" · vraag "+p.activePractice.position+" van "+p.activePractice.total:"");route={level:"books"};questionFilter=termFilter="all";$("historyStage").value="0";$("historyType").value="all";historyRequest++;detailHistoryRequest++;historyOffset=null;put("time",has?fmtTime(p.studyMilliseconds):"Nog geen gegevens");renderBooks($("overviewBooks"),p);renderTime(p);renderOverviewDetails(p);renderActivities(p);renderMistakes(p);
-const settingsVisible=!shareMode&&profile.canManageSettings===true;const canManage=settingsVisible&&!demoMode&&!!parentToken;$("settingsTab").hidden=!settingsVisible;$("backProfiles").hidden=shareMode;$("refreshProfile").hidden=demoMode||shareMode;if(settingsVisible){const s=data.settings||{};renderBonusSettings(s.bonus_unlocked_lessons,canManage);put("bonusSettingsStatus","");$("theory").checked=s.theory_required!==false;$("practiceTest").checked=s.practice_before_test!==false;$("practiceTerms").checked=s.practice_before_terms!==false;["theory","practiceTest","practiceTerms","saveSettings","unlockOne","unlockDay","resetSettings"].forEach(id=>$(id).disabled=!canManage);$("settingsStatus").textContent=demoMode?"Voorbeeldweergave: instellingen kunnen hier niet worden opgeslagen.":""}showPanel("overviewTab")}
+const settingsVisible=!shareMode&&profile.canManageSettings===true;const canManage=settingsVisible&&!demoMode&&!!parentToken;$("settingsTab").hidden=!settingsVisible;$("backProfiles").hidden=shareMode;$("refreshProfile").hidden=demoMode||shareMode;if(settingsVisible){const s=data.settings||{};$("theory").checked=s.theory_required!==false;$("practiceTest").checked=s.practice_before_test!==false;$("practiceTerms").checked=s.practice_before_terms!==false;["theory","practiceTest","practiceTerms","saveSettings","unlockOne","unlockDay","resetSettings"].forEach(id=>$(id).disabled=!canManage);$("settingsStatus").textContent=demoMode?"Voorbeeldweergave: instellingen kunnen hier niet worden opgeslagen.":""}showPanel("overviewTab")}
 function summaryData(){return currentData?.summary||currentData||{}}
 function statFor(stage){return arr(summaryData().parts).find(s=>Number(s.stage)===Number(stage))||{stage};}
 const themes=[...new Set(CATALOG.map(c=>c.theme))];
@@ -259,32 +240,6 @@ $("moreHistory").addEventListener("click",()=>loadHistory(false));
 $("refreshProfile").addEventListener("click",()=>{if(currentProfile&&!demoMode&&!shareMode)selectProfile(currentProfile)});
 $("tokenForm").addEventListener("submit",e=>{e.preventDefault();loadToken($("token").value.trim().toLowerCase())});
 document.querySelectorAll(".tab").forEach(b=>{b.innerHTML=navIcon(b.dataset.tab)+b.textContent;b.addEventListener("click",()=>{if(b.hidden)return;const tabs={overview:"overviewTab",library:"libraryTab",activities:"activitiesTab",mistakes:"mistakesTab",settings:"settingsTabContent"};if(b.dataset.tab==="library")route={level:"books"};showPanel(tabs[b.dataset.tab]);if(b.dataset.tab==="activities")loadHistory(true)})});
-$("saveBonusAccess").addEventListener("click",async()=>{
-  const profile=currentProfile,requestId=profileRequest;
-  if(!profile?.canManageSettings||demoMode||shareMode||!parentToken)return;
-  const button=$("saveBonusAccess");
-  const inputs=[...$("bonusSettings").querySelectorAll("input")];
-  const chapters=inputs.filter(input=>input.checked).map(input=>input.value);
-  const stillSelected=()=>profile===currentProfile&&requestId===profileRequest;
-  button.disabled=true;
-  inputs.forEach(input=>input.disabled=true);
-  put("bonusSettingsStatus","Vrijgave opslaan…");
-  try{
-    const data=await postParent({action:"saveBonusAccess",chapters});
-    if(!stillSelected())return;
-    if(!Array.isArray(data.bonusUnlockedLessons))throw Error("Vrijgave niet bevestigd.");
-    currentData.settings={...currentData.settings,bonus_unlocked_lessons:data.bonusUnlockedLessons};
-    renderBonusSettings(data.bonusUnlockedLessons,true);
-    put("bonusSettingsStatus","Vrijgave opgeslagen.");
-  }catch(error){
-    if(stillSelected())put("bonusSettingsStatus",error.message);
-  }finally{
-    if(stillSelected()){
-      button.disabled=false;
-      inputs.forEach(input=>input.disabled=false);
-    }
-  }
-});
 $("saveSettings").addEventListener("click",async()=>{try{const data=await postParent({action:"saveSettings",settings:{theory_required:$("theory").checked,practice_before_test:$("practiceTest").checked,practice_before_terms:$("practiceTerms").checked}});currentData=data;renderDashboard(data,currentProfile);$("settingsStatus").textContent="Instellingen opgeslagen."}catch(e){$("settingsStatus").textContent=e.message}});
 $("unlockOne").addEventListener("click",async()=>{try{await postParent({action:"unlockOneTest"});$("settingsStatus").textContent="Eén proeftoets tijdelijk vrijgegeven."}catch(e){$("settingsStatus").textContent=e.message}});
 $("unlockDay").addEventListener("click",async()=>{try{const data=await postParent({action:"unlockDay"});currentData=data;renderDashboard(data,currentProfile);$("settingsStatus").textContent="Leerbeperkingen 24 uur ontgrendeld."}catch(e){$("settingsStatus").textContent=e.message}});
