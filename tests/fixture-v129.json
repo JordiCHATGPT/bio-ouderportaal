@@ -1,0 +1,4128 @@
+{
+  "profile": {
+    "userId": "synthetic-profile",
+    "displayName": "Testleerling",
+    "kind": "linked",
+    "canManageSettings": false
+  },
+  "settings": {
+    "theory_required": true,
+    "practice_before_test": true,
+    "practice_before_terms": true
+  },
+  "summary": {
+    "parts": [
+      {
+        "stage": 1,
+        "knowledgePassed": true,
+        "scoreTotal": 1,
+        "scoreGood": 1,
+        "completed": 1,
+        "goalTotal": 3,
+        "goals": [
+          {
+            "id": 1,
+            "title": "Wat is een organisme?",
+            "theoryDone": true,
+            "total": 5,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 2,
+            "title": "De zeven levenskenmerken",
+            "theoryDone": false,
+            "total": 10,
+            "attempted": 1,
+            "good": 1,
+            "percent": 100
+          },
+          {
+            "id": 3,
+            "title": "Levend, dood of levenloos?",
+            "theoryDone": false,
+            "total": 11,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 1,
+        "knowledgeCompleted": true,
+        "roundsComplete": true,
+        "currentGood": 1,
+        "currentDone": 1,
+        "currentTotal": 26,
+        "currentPercent": 100,
+        "reviewedQuestions": 1,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Organisme",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Levenskenmerken",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Levend",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Dood",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Levenloos",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Voeden",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Ademhalen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Uitscheiden",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Waarnemen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Bewegen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Groeien",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Voortplanten",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [
+          {
+            "id": "A-t1-p1-v1",
+            "goal": 2,
+            "question": "Een plant groeit richting een raam, hoewel hij geen ogen of benen heeft. Welke conclusie klopt?",
+            "attempts": 1,
+            "correct": 1,
+            "incorrect": 0,
+            "streak": 0,
+            "nextDue": null,
+            "lastGood": true,
+            "history": [
+              {
+                "when": "2026-12-01T10:00:00Z",
+                "answer": "Een levend wezen",
+                "good": true
+              }
+            ]
+          }
+        ],
+        "retired": []
+      },
+      {
+        "stage": 2,
+        "completed": 0,
+        "goalTotal": 3,
+        "goals": [
+          {
+            "id": 4,
+            "title": "Groei of ontwikkeling?",
+            "theoryDone": false,
+            "total": 6,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 5,
+            "title": "Hoe zit een zaad in elkaar?",
+            "theoryDone": false,
+            "total": 11,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 6,
+            "title": "Van zaad tot nieuwe zaden",
+            "theoryDone": false,
+            "total": 6,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 23,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Groei",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Ontwikkeling",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zaadhuid",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Navel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Poortje",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kiem",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zaadlobben",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kieming",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kiemplant",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Levenscyclus",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 3,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 7,
+            "title": "Wat verandert er?",
+            "theoryDone": false,
+            "total": 6,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 8,
+            "title": "Vlinder en kikker vergelijken",
+            "theoryDone": false,
+            "total": 19,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 25,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Metamorfose",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Larve",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Rups",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Pop",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Imago",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kikkerdril",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kikkervisje",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Vervellen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Stadium",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Cocon",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 4,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 9,
+            "title": "Drie soorten ontwikkeling",
+            "theoryDone": false,
+            "total": 9,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 10,
+            "title": "Levensfasen en groeispurt",
+            "theoryDone": false,
+            "total": 22,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 31,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Lichamelijke ontwikkeling",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Geestelijke ontwikkeling",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Motorische ontwikkeling",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Groeispurt",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Peuter",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kleuter",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Puber",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Adolescent",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Levensfasen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Baby",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Schoolgaand kind",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Puberteit",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Volwassene",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Oudere",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 5,
+        "completed": 0,
+        "goalTotal": 3,
+        "goals": [
+          {
+            "id": 11,
+            "title": "Waarom is fotosynthese belangrijk?",
+            "theoryDone": false,
+            "total": 5,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 12,
+            "title": "De stoffen en energie",
+            "theoryDone": false,
+            "total": 17,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 13,
+            "title": "Grondstoffen en brandstoffen",
+            "theoryDone": false,
+            "total": 5,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 27,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Fotosynthese",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Glucose",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Koolstofdioxide",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zuurstof",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Grondstof",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Fossiele brandstof",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Energierijke stof",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Voedingsstoffen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 6,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 14,
+            "title": "Planten aangepast aan hun omgeving",
+            "theoryDone": false,
+            "total": 11,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 15,
+            "title": "Dieren: voedsel, bewegen en verdediging",
+            "theoryDone": false,
+            "total": 21,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 32,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Aanpassing",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Gestroomlijnd",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kegelsnavel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Pincetsnavel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Haaksnavel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zoolganger",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Teenganger",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Topganger",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Schutkleur",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Priemsnavel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zeefsnavel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Miereneter",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Knaagdier",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Gif",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Uitdroging",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 7,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 16,
+            "title": "Welk deel van een plant eten we?",
+            "theoryDone": false,
+            "total": 20,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 16,
+            "title": "Licht en groei in de tuinbouw",
+            "theoryDone": false,
+            "total": 20,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 20,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Voedingsgewas",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Wortelgewas",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Stengel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Bladgroente",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Vrucht",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zaad",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Groeilamp",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Rood en blauw licht",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 8,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 17,
+            "title": "Nestblijvers herkennen",
+            "theoryDone": false,
+            "total": 16,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 17,
+            "title": "Nestvlieders vergelijken",
+            "theoryDone": false,
+            "total": 16,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 16,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Nestblijver",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Nestvlieder",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Ouderlijke verzorging",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Verenkleed",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Ontwikkelingsstadium",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 9,
+        "completed": 0,
+        "goalTotal": 7,
+        "goals": [
+          {
+            "id": 18,
+            "title": "Twee manieren van tekenen",
+            "theoryDone": false,
+            "total": 4,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 19,
+            "title": "Buitenaanzicht en doorsneden",
+            "theoryDone": false,
+            "total": 6,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 20,
+            "title": "Biologische tekenregels",
+            "theoryDone": false,
+            "total": 3,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 21,
+            "title": "Werken met een loep",
+            "theoryDone": false,
+            "total": 5,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 22,
+            "title": "Metingen in tabel of grafiek",
+            "theoryDone": false,
+            "total": 8,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 23,
+            "title": "Een grafiek lezen",
+            "theoryDone": false,
+            "total": 3,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 24,
+            "title": "Het gemiddelde berekenen",
+            "theoryDone": false,
+            "total": 5,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 34,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Natuurgetrouwe tekening",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Schematische tekening",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Buitenaanzicht",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Lengtedoorsnede",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Dwarsdoorsnede",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Loep",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Tabel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Grafiek",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Horizontale as",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Verticale as",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Gemiddelde",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Meetwaarde",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Eenheid",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 10,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 101,
+            "title": "Organen en hun plaats",
+            "theoryDone": false,
+            "total": 35,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 102,
+            "title": "Samenwerkende orgaanstelsels",
+            "theoryDone": false,
+            "total": 14,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 49,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Orgaan",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Orgaanstelsel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Borstholte",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Buikholte",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Middenrif",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Ademhalingsstelsel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Verteringsstelsel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Bloedvatenstelsel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zenuwstelsel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 11,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 111,
+            "title": "Wortel, stengel en blad",
+            "theoryDone": false,
+            "total": 17,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 112,
+            "title": "Transport en orgaanstelsels",
+            "theoryDone": false,
+            "total": 13,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 30,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Hoofdwortel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zijwortel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Wortelharen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Wortelstelsel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Mineralen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Reservestoffen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kruidachtige plant",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Houtachtige plant",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Bladsteel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Bladschijf",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Nerven",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Bladmoes",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Vaten",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Vaatbundel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Vatenstelsel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 12,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 121,
+            "title": "Van cel naar weefsel",
+            "theoryDone": false,
+            "total": 11,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 122,
+            "title": "Blad en jaarringen",
+            "theoryDone": false,
+            "total": 12,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 23,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Cel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Weefsel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Tussencelstof",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Botweefsel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kraakbeenweefsel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Spierweefsel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Opperhuid",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Huidmondje",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Cambium",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Jaarring",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zenuwweefsel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 13,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 131,
+            "title": "De dierlijke cel",
+            "theoryDone": false,
+            "total": 17,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 132,
+            "title": "De plantaardige cel",
+            "theoryDone": false,
+            "total": 24,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 41,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Cytoplasma",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Celmembraan",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Celkern",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kernmembraan",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Celorganel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Mitochondrium",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Ribosoom",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Vacuole",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Celwand",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Plastide",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Bladgroenkorrel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kleurstofkorrel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zetmeelkorrel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 14,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 141,
+            "title": "Chromosomen en DNA",
+            "theoryDone": false,
+            "total": 11,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 142,
+            "title": "Genen en eigenschappen",
+            "theoryDone": false,
+            "total": 12,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 23,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Chromosoom",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Lichaamscel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "DNA",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Base",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Basenpaar",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Gen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Erfelijke eigenschap",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Celkern",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Genexpressie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Complementaire DNA-streng",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 15,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 151,
+            "title": "De celcyclus",
+            "theoryDone": false,
+            "total": 23,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 152,
+            "title": "Specialisatie en stamcellen",
+            "theoryDone": false,
+            "total": 11,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 34,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Celdeling",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kerndeling",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Moedercel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Dochtercel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Plasmagroei",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Celcyclus",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Gespecialiseerde cel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Stamcel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Embryonale stamcel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Stamceltherapie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "DNA-kopie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Chromosoomverdubbeling",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 16,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 161,
+            "title": "De axolotl en zijn leefomgeving",
+            "theoryDone": false,
+            "total": 8,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 162,
+            "title": "Regeneratie, weefsel en DNA",
+            "theoryDone": false,
+            "total": 11,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 19,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Axolotl",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Neotenie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Regeneratie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Weefsel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Gespecialiseerde cel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Stamcel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Celdeling",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 17,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 171,
+            "title": "Eén cel kan genoeg zijn",
+            "theoryDone": false,
+            "total": 10,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 172,
+            "title": "Amoebe en pantoffeldiertje",
+            "theoryDone": false,
+            "total": 17,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 27,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Eencellige",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Amoebe",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Pantoffeldiertje",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Schijnvoetjes",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Voedingsvacuole",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Trilhaartjes",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Celmond",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Celanus",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 18,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 181,
+            "title": "DNA-verschillen en identificatie",
+            "theoryDone": false,
+            "total": 8,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 182,
+            "title": "DNA-profielen en verwantschap afleiden",
+            "theoryDone": false,
+            "total": 15,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 23,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "DNA-verwantschapsonderzoek",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "DNA-profiel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Bandje",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Erfelijkheid",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Chromosomenpaar",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "DNA-fragment",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Identificatie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Repeterende DNA-reeks",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Repeterend DNA",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "DNA-isolatie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 19,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 191,
+            "title": "Microscopen en hun onderdelen",
+            "theoryDone": false,
+            "total": 12,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 192,
+            "title": "Preparaat maken en practicum",
+            "theoryDone": false,
+            "total": 20,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 32,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Microscoop",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Oculair",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Objectief",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Voorwerptafel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Scherpstelknop",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Preparaat",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Voorwerpglas",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Dekglaasje",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Vergroting",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Biologische tekening",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Revolver",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Diafragma",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Stereomicroscoop",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kleine scherpstelschroef",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Grote scherpstelschroef",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Tubus",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 20,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 201,
+            "title": "Hoofdgroepen en rijken",
+            "theoryDone": false,
+            "total": 15,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 202,
+            "title": "Van rijk tot soort",
+            "theoryDone": false,
+            "total": 14,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 29,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Kenmerk",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Prokaryoot",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Eukaryoot",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Rijk",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Stam",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Klasse",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Orde",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Familie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Geslacht",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Soort",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Vertakkingsschema",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Archaea",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Chromista",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Protozoa",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 21,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 211,
+            "title": "Soorten, rassen en variatie",
+            "theoryDone": false,
+            "total": 9,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 212,
+            "title": "Evolutie en DNA",
+            "theoryDone": false,
+            "total": 13,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 22,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Soort",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Ras",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Variatie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Selectie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Evolutie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Verwantschap",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Gemeenschappelijke voorouder",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "DNA-sequentie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "DNA-sequencing",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Vruchtbare nakomelingen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 22,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 221,
+            "title": "Symmetrie en skelet",
+            "theoryDone": false,
+            "total": 10,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 222,
+            "title": "Zes diergroepen herkennen",
+            "theoryDone": false,
+            "total": 17,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 27,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Tweezijdig symmetrisch",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Veelzijdig symmetrisch",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Niet-symmetrisch",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Skelet",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Inwendig skelet",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Uitwendig skelet",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Sponsdieren",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Neteldieren",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Weekdieren",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Geleedpotigen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Stekelhuidigen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Gewervelden",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 23,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 231,
+            "title": "Acht stammen van planten volgens het boek",
+            "theoryDone": false,
+            "total": 14,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 232,
+            "title": "Sporenplanten, zaadplanten en voorbeelden",
+            "theoryDone": false,
+            "total": 20,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 34,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Vaatplant",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Groenwier",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zaadplant",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Sporenplant",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Spore",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Wortel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Transportvaten",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Varen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Mos",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Bloem",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Cyanobacterie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Blauwgroene wieren",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Roodwieren",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kranswieren",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Hauwmossen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Bladmossen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Levermossen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Paardenstaart",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 24,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 241,
+            "title": "Bouw en voortplanting",
+            "theoryDone": false,
+            "total": 11,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 242,
+            "title": "Schimmels in natuur en maatschappij",
+            "theoryDone": false,
+            "total": 12,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 23,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Schimmel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Gist",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Schimmeldraden",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Sporen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Paddenstoel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Knopvorming",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Infectie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Biotechnologie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Penicilline",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Afbreker",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 25,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 251,
+            "title": "Bouw en voortplanting",
+            "theoryDone": false,
+            "total": 11,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 252,
+            "title": "Nuttig en schadelijk",
+            "theoryDone": false,
+            "total": 16,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 27,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Bacterie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Prokaryoot",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Binaire deling",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Celwand",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Afbreker",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Darmflora",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Infectie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Antibioticum",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Resistentie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Voedselbederf",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kokken",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Bacillen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Spirillen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 26,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 261,
+            "title": "Ontdekkingsreizigers in het Mekonggebied",
+            "theoryDone": false,
+            "total": 8,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 262,
+            "title": "Is de soort echt nieuw?",
+            "theoryDone": false,
+            "total": 17,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 25,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Omgevings-DNA",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Determineertabel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Monster",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Soorteninventarisatie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "DNA-spoor",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Waarneming",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Conclusie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Betrouwbaarheid",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Mekong",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "DNA-sequentie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Soortbeschrijving",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 27,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 271,
+            "title": "Vijf groepen gewervelden",
+            "theoryDone": false,
+            "total": 10,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 272,
+            "title": "Kenmerken vergelijken",
+            "theoryDone": false,
+            "total": 16,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 26,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Gewervelde",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Vis",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Amfibie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Reptiel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Vogel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zoogdier",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Warmbloedig",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Koudbloedig",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Levendbarend",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zogen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kieuw",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Wervelkolom",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 28,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 281,
+            "title": "Pantser, poten en segmenten",
+            "theoryDone": false,
+            "total": 10,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 282,
+            "title": "Vier belangrijke groepen",
+            "theoryDone": false,
+            "total": 18,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 28,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Geleedpotige",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Uitwendig skelet",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Segment",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Gelede poten",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Insect",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Spinachtige",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kreeftachtige",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Veelpotige",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Vervellen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Borststuk",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zespotigen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Gifkakigen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Hogere kreeftachtigen",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 29,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 291,
+            "title": "De stappen van onderzoek",
+            "theoryDone": false,
+            "total": 11,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 292,
+            "title": "Determineren met keuzestappen",
+            "theoryDone": false,
+            "total": 14,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 25,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Onderzoeksvraag",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Hypothese",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Werkplan",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Waarneming",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Resultaat",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Conclusie",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Determineertabel",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kenmerk",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Controlevariabele",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Herhaling",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      },
+      {
+        "stage": 30,
+        "completed": 0,
+        "goalTotal": 2,
+        "goals": [
+          {
+            "id": 301,
+            "title": "Een rondreizende plant",
+            "theoryDone": false,
+            "total": 9,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          },
+          {
+            "id": 302,
+            "title": "Zaden en hun verspreiding",
+            "theoryDone": false,
+            "total": 15,
+            "attempted": 0,
+            "good": 0,
+            "percent": null
+          }
+        ],
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "roundsComplete": true,
+        "currentGood": 0,
+        "currentDone": 0,
+        "currentTotal": 24,
+        "currentPercent": null,
+        "reviewedQuestions": 0,
+        "dueQuestions": 0,
+        "masteredQuestions": 0,
+        "termsReviewed": 0,
+        "terms": [
+          {
+            "name": "Steppenroller",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zaadverspreiding",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Windverspreiding",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Kieming",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Zaad",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Aanpassing",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Levenscyclus",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          },
+          {
+            "name": "Loogkruid",
+            "seen": false,
+            "step": 0,
+            "due": null,
+            "difficult": false
+          }
+        ],
+        "questions": [],
+        "retired": []
+      }
+    ],
+    "knowledgeControls": 1,
+    "studyMilliseconds": 180000,
+    "studyByMode": {
+      "practice": 180000
+    },
+    "detailsVersion": 2,
+    "completedGoals": 1,
+    "sessionCount": 1,
+    "overallGood": 1,
+    "overallTotal": 1,
+    "historyStored": 1,
+    "historyMissing": 0,
+    "archiveReady": true,
+    "sessions": [
+      {
+        "book": "A",
+        "when": "2026-12-01T10:00:00Z",
+        "stage": 1,
+        "scope": [
+          1
+        ],
+        "mode": "practice",
+        "repetition": false,
+        "activity": "Oefenen",
+        "score": 1,
+        "total": 1,
+        "mistakeCount": 0,
+        "items": [
+          {
+            "id": "A-t1-p1-v1",
+            "stage": 1,
+            "goal": 0,
+            "question": "Wat is een organisme?",
+            "answer": "Een levend wezen",
+            "correct": "Een levend wezen",
+            "good": true,
+            "explanation": "Synthetische testuitleg.",
+            "selfAssessed": false,
+            "labels": []
+          }
+        ]
+      }
+    ],
+    "bookBRounds": [
+      {
+        "book": "B",
+        "roundId": "00000000000000000000000000000005",
+        "when": "2026-12-04T11:00:00Z",
+        "stage": 401,
+        "scope": [
+          401
+        ],
+        "mode": "review-test",
+        "repetition": true,
+        "activity": "Herhaling",
+        "score": 1,
+        "total": 1,
+        "mistakeCount": 0,
+        "items": [
+          {
+            "id": "B-t4-p1-v1",
+            "stage": 401,
+            "goal": 0,
+            "question": "Welk onderdeel beschermt de hersenen?",
+            "answer": "Schedel",
+            "correct": "Schedel",
+            "good": true,
+            "explanation": "Synthetische testuitleg.",
+            "selfAssessed": false,
+            "labels": []
+          }
+        ]
+      },
+      {
+        "book": "B",
+        "roundId": "00000000000000000000000000000004",
+        "when": "2026-12-03T11:00:00Z",
+        "stage": 401,
+        "scope": [
+          401
+        ],
+        "mode": "challenge",
+        "repetition": false,
+        "activity": "Uitdaging",
+        "score": 1,
+        "total": 1,
+        "mistakeCount": 0,
+        "items": [
+          {
+            "id": "B-t4-p1-v8",
+            "stage": 401,
+            "goal": 0,
+            "question": "Waarom zijn ribben beweeglijk?",
+            "answer": "Om ademhaling mogelijk te maken",
+            "correct": "Om ademhaling mogelijk te maken",
+            "good": true,
+            "explanation": "Synthetische testuitleg.",
+            "selfAssessed": false,
+            "labels": []
+          }
+        ]
+      },
+      {
+        "book": "B",
+        "roundId": "00000000000000000000000000000003",
+        "when": "2026-12-02T11:00:00Z",
+        "stage": 401,
+        "scope": [
+          401
+        ],
+        "mode": "practice",
+        "repetition": false,
+        "activity": "Oefenen",
+        "score": 1,
+        "total": 2,
+        "mistakeCount": 1,
+        "items": [
+          {
+            "id": "B-t4-p1-v1",
+            "stage": 401,
+            "goal": 0,
+            "question": "Welk onderdeel beschermt de hersenen?",
+            "answer": "Ribben",
+            "correct": "Schedel",
+            "good": false,
+            "explanation": "Synthetische testuitleg.",
+            "selfAssessed": false,
+            "labels": []
+          },
+          {
+            "id": "B-t4-p1-open1",
+            "stage": 401,
+            "goal": 0,
+            "question": "Noem twee functies van het skelet.",
+            "answer": "Stevigheid en bescherming",
+            "correct": "Stevigheid en bescherming",
+            "good": true,
+            "explanation": "Synthetische testuitleg.",
+            "selfAssessed": true,
+            "pointsEarned": 2,
+            "pointsTotal": 2,
+            "labels": []
+          }
+        ]
+      },
+      {
+        "book": "B",
+        "roundId": "00000000000000000000000000000001",
+        "when": "2026-12-01T11:00:00Z",
+        "stage": 401,
+        "scope": [
+          401
+        ],
+        "mode": "knowledge",
+        "knowledgeCompleted": true,
+        "knowledgePassed": true,
+        "repetition": false,
+        "activity": "Kenniscontrole",
+        "score": 3,
+        "total": 3,
+        "mistakeCount": 0,
+        "items": [
+          {
+            "id": "B-t4-p1-c1",
+            "stage": 401,
+            "goal": 0,
+            "question": "Welke functie heeft het skelet?",
+            "answer": "Stevigheid",
+            "correct": "Stevigheid",
+            "good": true,
+            "explanation": "Synthetische testuitleg.",
+            "selfAssessed": false,
+            "labels": []
+          },
+          {
+            "id": "B-t4-p1-c2",
+            "stage": 401,
+            "goal": 0,
+            "question": "Wat beschermt de schedel?",
+            "answer": "Hersenen",
+            "correct": "Hersenen",
+            "good": true,
+            "explanation": "Synthetische testuitleg.",
+            "selfAssessed": false,
+            "labels": []
+          },
+          {
+            "id": "B-t4-p1-c3",
+            "stage": 401,
+            "goal": 0,
+            "question": "Wat beschermt de borstkas?",
+            "answer": "Hart en longen",
+            "correct": "Hart en longen",
+            "good": true,
+            "explanation": "Synthetische testuitleg.",
+            "selfAssessed": false,
+            "labels": []
+          }
+        ]
+      },
+      {
+        "book": "B",
+        "roundId": "00000000000000000000000000000002",
+        "when": "2026-12-01T10:30:00Z",
+        "stage": 401,
+        "scope": [
+          401
+        ],
+        "mode": "knowledge",
+        "knowledgeCompleted": true,
+        "knowledgePassed": false,
+        "repetition": false,
+        "activity": "Kenniscontrole",
+        "score": 2,
+        "total": 3,
+        "mistakeCount": 1,
+        "items": [
+          {
+            "id": "B-t4-p1-c1",
+            "stage": 401,
+            "goal": 0,
+            "question": "Welke functie heeft het skelet?",
+            "answer": "Stevigheid",
+            "correct": "Stevigheid",
+            "good": true,
+            "explanation": "Synthetische testuitleg.",
+            "selfAssessed": false,
+            "labels": []
+          },
+          {
+            "id": "B-t4-p1-c2",
+            "stage": 401,
+            "goal": 0,
+            "question": "Wat beschermt de schedel?",
+            "answer": "Hart",
+            "correct": "Hersenen",
+            "good": false,
+            "explanation": "Synthetische testuitleg.",
+            "selfAssessed": false,
+            "labels": []
+          },
+          {
+            "id": "B-t4-p1-c3",
+            "stage": 401,
+            "goal": 0,
+            "question": "Wat beschermt de borstkas?",
+            "answer": "Hart en longen",
+            "correct": "Hart en longen",
+            "good": true,
+            "explanation": "Synthetische testuitleg.",
+            "selfAssessed": false,
+            "labels": []
+          }
+        ]
+      }
+    ],
+    "bookBArchiveReady": true,
+    "bookBCatalog": [
+      {
+        "number": 4,
+        "title": "Stevigheid en beweging",
+        "parts": [
+          {
+            "label": "§1",
+            "title": "Het skelet",
+            "stage": 401
+          },
+          {
+            "label": "§2",
+            "title": "De bouw van botten",
+            "stage": 402
+          },
+          {
+            "label": "§3",
+            "title": "Beenverbindingen",
+            "stage": 403
+          },
+          {
+            "label": "§4",
+            "title": "Spieren",
+            "stage": 404
+          },
+          {
+            "label": "§5",
+            "title": "De wervelkolom",
+            "stage": 405
+          },
+          {
+            "label": "§6",
+            "title": "Gezond bewegen",
+            "stage": 406
+          },
+          {
+            "label": "S",
+            "title": "Samenhang · Snurkende buldogs",
+            "stage": null
+          },
+          {
+            "label": "§7",
+            "title": "Vorm en functie van botten",
+            "stage": null
+          },
+          {
+            "label": "§8",
+            "title": "Blessures",
+            "stage": null
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Waarneming, gedrag en regeling",
+        "parts": [
+          {
+            "label": "§1",
+            "title": "Je omgeving waarnemen",
+            "stage": null
+          },
+          {
+            "label": "§2",
+            "title": "Voelen, ruiken en proeven",
+            "stage": null
+          },
+          {
+            "label": "§3",
+            "title": "Horen en zien",
+            "stage": null
+          },
+          {
+            "label": "§4",
+            "title": "Het zenuwstelsel",
+            "stage": null
+          },
+          {
+            "label": "§5",
+            "title": "Gedrag",
+            "stage": null
+          },
+          {
+            "label": "§6",
+            "title": "Regeling",
+            "stage": null
+          },
+          {
+            "label": "S",
+            "title": "Samenhang · Van bultrug tot snotbot",
+            "stage": null
+          },
+          {
+            "label": "§7",
+            "title": "De hersenen",
+            "stage": null
+          },
+          {
+            "label": "§8",
+            "title": "Gehoorschade",
+            "stage": null
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Voortplanting bij planten en dieren",
+        "parts": [
+          {
+            "label": "§1",
+            "title": "Bloemen",
+            "stage": null
+          },
+          {
+            "label": "§2",
+            "title": "Bestuiving",
+            "stage": null
+          },
+          {
+            "label": "§3",
+            "title": "Bevruchting",
+            "stage": null
+          },
+          {
+            "label": "§4",
+            "title": "Vruchten en zaden",
+            "stage": null
+          },
+          {
+            "label": "§5",
+            "title": "Ongeslachtelijke voortplanting",
+            "stage": null
+          },
+          {
+            "label": "§6",
+            "title": "Geslachtelijke voortplanting",
+            "stage": null
+          },
+          {
+            "label": "S",
+            "title": "Samenhang · Mot gaat tot het gaatje",
+            "stage": null
+          },
+          {
+            "label": "§7",
+            "title": "Verspreiding van zaden",
+            "stage": null
+          },
+          {
+            "label": "§8",
+            "title": "Mannelijke en vrouwelijke organen",
+            "stage": null
+          }
+        ]
+      }
+    ],
+    "bookBParts": [
+      {
+        "stage": 401,
+        "rounds": 5,
+        "knowledgeCompleted": true,
+        "knowledgePassed": true,
+        "currentPercent": 100
+      },
+      {
+        "stage": 402,
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "knowledgePassed": false,
+        "currentPercent": null
+      },
+      {
+        "stage": 403,
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "knowledgePassed": false,
+        "currentPercent": null
+      },
+      {
+        "stage": 404,
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "knowledgePassed": false,
+        "currentPercent": null
+      },
+      {
+        "stage": 405,
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "knowledgePassed": false,
+        "currentPercent": null
+      },
+      {
+        "stage": 406,
+        "rounds": 0,
+        "knowledgeCompleted": false,
+        "knowledgePassed": false,
+        "currentPercent": null
+      }
+    ],
+    "mistakes": [],
+    "activePractice": null
+  }
+}
