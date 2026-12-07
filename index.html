@@ -124,6 +124,7 @@ async function request(body,withAuth){const headers={"Content-Type":"application
 function make(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n}
 function clear(node){node.replaceChildren()}
 let historyOffset=null,historyRequest=0,detailHistoryOffset=0,detailHistoryRequest=0,profileRequest=0;
+let mergedHistoryRows=[];
 let route={level:"books"},questionFilter="all",termFilter="all";
 const SUMMARY_KEYS=["overviewTab","libraryTab","activitiesTab","mistakesTab","settingsTabContent"];
 const NAV_ICONS={overview:'<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>',library:'<path d="M12 5v15M3 4h6a3 3 0 0 1 3 3 3 3 0 0 1 3-3h6v15h-6a3 3 0 0 0-3 2 3 3 0 0 0-3-2H3z"/>',activities:'<path d="M3 18h18M5 15l4-5 4 3 6-7"/>',mistakes:'<circle cx="12" cy="12" r="9"/><path d="m9 9 6 6m0-6-6 6"/>',settings:'<path d="M4 7h16M4 12h16M4 17h16"/><circle cx="8" cy="7" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="17" r="2"/>',folder:'<path d="M3 6h7l2 2h9v12H3z"/>',paragraph:'<path d="M6 3h8l4 4v14H6zM14 3v5h5M9 12h6M9 16h6"/>',check:'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',terms:'<path d="M5 5h14v14H5zM8 9h8M8 13h8M8 17h5"/>',question:'<circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2c-2 1-2 2-2 3M12 17h.01"/>'};
@@ -227,14 +228,15 @@ function renderOverviewDetails(p){
  const parts=arr(p.parts);const total=parts.reduce((n,x)=>n+(Number(x.goalTotal)||0),0);if(total)put("done",(Number(p.completedGoals)||0)+"/"+total);put("dueOverview",parts.some(x=>x.dueQuestions!==undefined)?parts.reduce((n,x)=>n+(Number(x.dueQuestions)||0),0):"—");renderDailyActivity(p);
  const host=$("themeOverview"),attention=$("attentionOverview");clear(host);clear(attention);
  themes.forEach(theme=>{const a=aggregateParts(CATALOG.filter(c=>c.theme===theme),p);libraryRow(host,{icon:"library",title:theme,sub:a.goals+" van "+a.goalTotal+" leerdoelen afgerond",percent:a.percent,value:a.percent==null?"Nog geen score":a.percent+"%",onClick:()=>openRoute({level:"parts",book:"A",theme})})});
- const weak=arr(p.parts).filter(x=>x.currentPercent!=null&&Number(x.currentDone)>0&&Number(x.currentPercent)<60).sort((a,b)=>a.currentPercent-b.currentPercent).slice(0,5);
+ for(const t of bookBThemes(p)){const theme="Thema "+t.number+" · "+t.title,parts=bookBParts(p).filter(c=>c.themeNumber===t.number&&c.stage!==null),started=parts.filter(c=>bRounds(c.stage,p).length).length;libraryRow(host,{icon:"library",title:"Deel B · "+theme,sub:parts.length?started+" van "+parts.length+" onderdelen gestart":"Nog geen lesstof",onClick:()=>openRoute({level:"parts",book:"B",theme})});}
+ const weak=[...arr(p.parts).filter(x=>x.currentPercent!=null&&Number(x.currentDone)>0).map(x=>({...x,book:"A"})),...bookBParts(p).filter(c=>c.stage!==null&&bPercent(c.stage,p)!==null).map(c=>({stage:c.stage,currentPercent:bPercent(c.stage,p),book:"B"}))].filter(x=>Number(x.currentPercent)<60).sort((a,b)=>a.currentPercent-b.currentPercent).slice(0,5);
  if(!weak.length){attention.append(make("p","muted","Geen onderdelen met een geregistreerde score onder 60%."));return}
- weak.forEach(x=>{const c=partInfo(x.stage);const b=libraryRow(attention,{icon:"paragraph",title:c.name,sub:c.theme,value:x.currentPercent+"%",onClick:()=>openRoute({level:"part",book:"A",theme:c.theme,stage:c.stage})});const v=b.querySelector(".row-value");if(v)v.classList.add("attention-score",Number(x.currentPercent)>=55?"near":"low")});
+ weak.forEach(x=>{const c=partInfo(x.stage);const b=libraryRow(attention,{icon:"paragraph",title:c.name,sub:c.theme,value:x.currentPercent+"%",onClick:()=>openRoute({level:"part",book:x.book,theme:c.theme,stage:c.stage})});const v=b.querySelector(".row-value");if(v)v.classList.add("attention-score",Number(x.currentPercent)>=55?"near":"low")});
 }
 function renderDailyActivity(p){
  const host=$("dailyActivity");clear(host);const days=Number($("overviewPeriod").value)||7,now=new Date(),counts=[];
  for(let i=days-1;i>=0;i--){const d=new Date(now);d.setDate(d.getDate()-i);counts.push({date:d.toDateString(),label:d.toLocaleDateString("nl-NL",{weekday:days===7?"short":undefined,day:days===7?undefined:"numeric"}),n:0})}
- for(const session of arr(p.sessions)){const d=new Date(session.when);const row=counts.find(x=>x.date===d.toDateString());if(row)row.n++}
+ for(const session of [...arr(p.sessions),...bRounds(null,p)]){const d=new Date(session.when);const row=counts.find(x=>x.date===d.toDateString());if(row)row.n++}
  const max=Math.max(1,...counts.map(x=>x.n));counts.forEach(x=>{const col=make("div","daily-column"),track=make("div","daily-track"),bar=make("div","daily-bar");bar.style.height=(x.n/max*100)+"%";track.append(bar);col.append(make("span","daily-count",String(x.n)),track,make("span","daily-label",x.label));host.append(col)});put("dailyNote","Aantal bewaarde rondes, niet actieve minuten. Oudere of ontbrekende historie kan buiten dit overzicht vallen.");
 }
 $("overviewPeriod").addEventListener("change",()=>{if(currentData)renderDailyActivity(summaryData())});
@@ -248,12 +250,12 @@ async function historyPage(stage,offset){return await postParent({action:"parent
 function localSessions(stage,mode){return [...arr(summaryData().sessions),...arr(summaryData().bookBRounds)].sort((a,b)=>String(b.when).localeCompare(String(a.when))).filter(s=>(!stage||arr(s.scope).includes(stage)||s.stage===stage)&&matchesMode(s,mode))}
 async function loadHistory(reset){
  const stage=Number($("historyStage").value)||0,mode=$("historyType").value||"all",p=summaryData(),id=++historyRequest,userId=currentProfile?.userId,host=$("activities"),more=$("moreHistory");
- if(reset){clear(host);historyOffset=0;}more.hidden=true;more.disabled=true;put("historyStatus","Rondes ophalen…");
+ if(reset){clear(host);historyOffset=0;mergedHistoryRows=[];}more.hidden=true;more.disabled=true;put("historyStatus","Rondes ophalen…");
  if(!demoMode&&!shareMode&&parentToken&&p.archiveReady&&!bookBParts(p).some(c=>c.stage===stage)){
-  try{const data=await historyPage(stage,historyOffset??0);if(id!==historyRequest||currentProfile?.userId!==userId)return;for(const s of arr(data.sessions).filter(s=>matchesMode(s,mode)))addSession(s,host);historyOffset=data.nextOffset;more.hidden=historyOffset===null;more.disabled=false;$("activitiesEmpty").hidden=host.children.length>0||historyOffset!==null;put("historyStatus",!host.children.length&&historyOffset!==null?"Geen passende rondes in deze pagina. Laad meer rondes om verder te zoeken.":"");}
+  try{const data=await historyPage(stage,historyOffset??0);if(id!==historyRequest||currentProfile?.userId!==userId)return;if(stage===0){mergedHistoryRows.push(...arr(data.sessions).filter(s=>s.book!=="B"));const combined=[...mergedHistoryRows,...bRounds(null,p)].filter(s=>matchesMode(s,mode)).sort((a,b)=>String(b.when).localeCompare(String(a.when)));clear(host);combined.forEach(s=>addSession(s,host));}else{for(const s of arr(data.sessions).filter(s=>matchesMode(s,mode)))addSession(s,host);}historyOffset=data.nextOffset;more.hidden=historyOffset===null;more.disabled=false;$("activitiesEmpty").hidden=host.children.length>0||historyOffset!==null;put("historyStatus",!host.children.length&&historyOffset!==null?"Geen passende rondes in deze pagina. Laad meer rondes om verder te zoeken.":"");}
   catch(e){if(id===historyRequest){put("historyStatus",e.message);more.disabled=false;}}return;
  }
- localSessions(stage,mode).forEach(s=>addSession(s,host));$("activitiesEmpty").hidden=host.children.length>0;more.hidden=true;put("historyStatus",demoMode?"Voorbeeldgegevens.":"Alle momenteel beschikbare rondes; het volledige archief is niet beschikbaar.");
+ localSessions(stage,mode).forEach(s=>addSession(s,host));$("activitiesEmpty").hidden=host.children.length>0;more.hidden=true;put("historyStatus",demoMode?"Voorbeeldgegevens.":bookBParts(p).some(c=>c.stage===stage)&&p.bookBArchiveReady===true?"Bewaarde en recente rondes.":"Alle momenteel beschikbare rondes; het volledige archief is niet bevestigd.");
 }
 async function loadDetailHistory(reset){
  const stage=route.stage,mode=route.section,p=summaryData(),id=++detailHistoryRequest,userId=currentProfile?.userId,host=$("detailSessions"),more=$("detailMore"),status=$("detailStatus");
