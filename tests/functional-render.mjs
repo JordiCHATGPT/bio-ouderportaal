@@ -18,7 +18,15 @@ async function run(source,fixture){
  check("A still navigable",()=>{api.openRoute({level:"books"});click("Deel A");click("Thema 1");click("Organismen");return api.route().book==="A"&&api.route().stage===1&&screen().textContent.includes("Leerdoelen")});
  check("A/B local history separation",()=>api.localSessions(1,"all").length===1&&api.localSessions(401,"all").length===5&&api.localSessions(0,"all").length===6);
  check("B overview attention",()=>$("attentionOverview").textContent.includes("Het skelet")&&$("attentionOverview").textContent.includes("50%"));
- check("No real network calls",()=>requests===0);return checks;
+ check("No real network calls",()=>requests===0);const mixed={"book":"B","roundId":"mixed-v136","when":"2026-12-09T20:00:00Z","stage":401,"scope":[401,404],"mode":"test","activity":"Proeftoets","score":1,"total":2,"items":[{"id":"B-t4-p1-v1","stage":401,"question":"Test skelet goed","answer":"goed","correct":"goed","good":true},{"id":"B-t4-p4-v1","stage":404,"question":"Test spieren fout","answer":"fout","correct":"goed","good":false}]};const mf=JSON.parse(JSON.stringify(fixture));mf.summary.bookBRounds.unshift(mixed);api.setup(mf);
+check("Mixed test occurs once in overall history",()=>api.localSessions(0,"test").length===1&&api.localSessions(0,"test")[0].score===1);
+check("Mixed test linked to both sections",()=>api.localSessions(401,"test").length===1&&api.localSessions(404,"test").length===1);
+check("Wrong answer not shown under skeleton",()=>{api.openRoute({level:"section",book:"B",theme,stage:401,section:"mistakes"});return !screen().textContent.includes("Test spieren fout")});
+check("Wrong answer shown under muscles",()=>{api.openRoute({level:"section",book:"B",theme,stage:404,section:"mistakes"});return screen().textContent.includes("Test spieren fout")});
+check("B test section present",()=>{api.openRoute({level:"part",book:"B",theme,stage:404});return screen().textContent.includes("Proeftoetsen")});
+check("A+B weighted score excludes B checks",()=>$("avg").textContent==="71%");
+check("B-only progress is recognized",()=>{const bf=JSON.parse(JSON.stringify(mf));Object.assign(bf.summary,{completedGoals:0,sessionCount:0,studyMilliseconds:0,overallTotal:0,overallGood:0,sessions:[],mistakes:[]});api.setup(bf);return $("avg").textContent==="67%"&&$("tests").textContent==="4"});
+return checks;
 }
 const html=readFileSync(new URL("../index.html",import.meta.url),"utf8");
 const fixture=JSON.parse(readFileSync(new URL("./fixture-v129.json",import.meta.url),"utf8"));

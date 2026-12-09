@@ -4,6 +4,7 @@ import { readFileSync, mkdirSync } from 'node:fs';
 import { createServer } from 'node:http';
 const html=readFileSync(new URL('../index.html',import.meta.url));
 const fixture=JSON.parse(readFileSync(new URL('./fixture-v129.json',import.meta.url),'utf8'));
+fixture.summary.bookBRounds.unshift({"book":"B","roundId":"mixed-v136","when":"2026-12-09T20:00:00Z","stage":401,"scope":[401,404],"mode":"test","activity":"Proeftoets","score":1,"total":2,"items":[{"id":"B-t4-p1-v1","stage":401,"question":"Test skelet goed","answer":"goed","correct":"goed","good":true},{"id":"B-t4-p4-v1","stage":404,"question":"Test spieren fout","answer":"fout","correct":"goed","good":false}]});
 const server=createServer((req,res)=>{res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});res.end(html)});
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const url='http://127.0.0.1:'+server.address().port;
@@ -47,6 +48,7 @@ try {
     if(key==='practice'){await row('Oefenen').click();assert.match(await screen.innerText(),/Gegeven antwoord/);await shot('08-answer');await back();}
     await back();
    }
+   await page.locator('#breadcrumbs button').first().click();await row('Deel B').click();await row('Thema 4').click();await row('Het skelet').click();await row('Gemaakte fouten').click();assert.ok(!(await screen.innerText()).includes('Test spieren fout'));await back();await back();await row('Spieren').click();await row('Gemaakte fouten').click();assert.match(await screen.innerText(),/Test spieren fout/);await back();await row('Proeftoetsen').click();await row('Proeftoets').click();assert.match(await screen.innerText(),/1 \/ 2 goed/);await shot('10-mixed-test');if(name==='phone'){await page.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));const bounds=await page.evaluate(()=>{const a=document.querySelector('#libraryScreen .answer-card:last-of-type'),n=document.querySelector('.portal-sidebar .tabs');return {answerBottom:a.getBoundingClientRect().bottom,navTop:n.getBoundingClientRect().top}});assert.ok(bounds.answerBottom<=bounds.navTop,'Last answer obscured '+JSON.stringify(bounds));}
    await page.locator('[data-tab=activities]').click();await page.locator('#activities .session-card').first().waitFor({state:'visible'});await shot('09-history');assert.equal(errors.length,0,errors.join('; '));console.log(name+' PASS');
   }catch(e){failures.push(name+': '+e.stack);await page.screenshot({path:'test-screenshots/'+name+'-failure.png',fullPage:true}).catch(()=>{});}
   finally{await context.close();}
