@@ -23,7 +23,7 @@ jobs:
           --health-timeout 5s
           --health-retries 10
     steps:
-      - name: Run exact migration and synthetic regression from app commit af8a07f
+      - name: Run exact migration and synthetic regression from app PR #137 at 005dec2
         shell: bash
         env:
           PGPASSWORD: local-test-only
