@@ -1,0 +1,127 @@
+name: Isolated PostgreSQL archive regression
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/portal-postgres.yml'
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: local-test-only
+          POSTGRES_DB: archive_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d archive_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - name: Run exact migration and synthetic regression from app PR #137 at 005dec2
+        shell: bash
+        env:
+          PGPASSWORD: local-test-only
+        run: |
+          set -euo pipefail
+          mkdir -p "${RUNNER_TEMP}/archive-test/supabase/migrations" "${RUNNER_TEMP}/archive-test/supabase/tests"
+          cat > "${RUNNER_TEMP}/archive-test/supabase/migrations/20261204221500_archive_book_b_rounds.sql" <<'MIGRATION_SQL'
+          -- Preserve the existing A archive and extend the same archive to Deel B with catalog-independent stage validation.
+          create or replace function bio_internal.archive_rounds()
+          returns trigger language plpgsql security definer set search_path to 'pg_catalog' as $$
+          declare
+            snapshots jsonb[];
+            snapshot jsonb;
+          begin
+            snapshots := array[new.progress];
+            if tg_op = 'UPDATE' then
+              if new.progress->'sessions' is not distinct from old.progress->'sessions'
+                 and coalesce(new.progress#>'{aggregate,learningResults,bookBRounds}',new.progress->'bookBRounds')
+                   is not distinct from coalesce(old.progress#>'{aggregate,learningResults,bookBRounds}',old.progress->'bookBRounds') then
+                return new;
+              end if;
+              snapshots := array[old.progress, new.progress];
+            end if;
+            foreach snapshot in array snapshots loop
+              insert into public.bio_round_archive(user_id, session_key, session_when, stages, session)
+              select new.user_id,
+                encode(sha256(convert_to(case when source.is_book_b and s->>'roundId' ~ '^[0-9a-f]{32}$'
+                  then 'B:' || (s->>'roundId') else s::text end,'UTF8')),'hex'), coalesce(s->>'when',''),
+                array(select distinct n::integer from (
+                  select x #>> '{}' as n from jsonb_array_elements(case when jsonb_typeof(s->'scope')='array' then s->'scope' else '[]'::jsonb end) x
+                  union all select i->>'stage' from jsonb_array_elements(case when jsonb_typeof(s->'items')='array' then s->'items' else '[]'::jsonb end) i
+                  union all select s->>'stage'
+                ) q where case when source.is_book_b then case when n ~ '^[1-9][0-9]{0,8}$' then n::integer > 30 else false end else n ~ '^(?:[1-9]|[12][0-9]|30)$' end), s
+              from (
+                select value s, false is_book_b from jsonb_array_elements(case when jsonb_typeof(snapshot->'sessions')='array' then snapshot->'sessions' else '[]'::jsonb end)
+                union all
+                select value s, true is_book_b
+                from (select coalesce(snapshot#>'{aggregate,learningResults,bookBRounds}',snapshot->'bookBRounds') as rounds) stored
+                cross join lateral jsonb_array_elements(case when jsonb_typeof(rounds)='array' then rounds else '[]'::jsonb end)
+                where value->>'book'='B' and case when value->>'stage' ~ '^[1-9][0-9]{0,8}$' then (value->>'stage')::integer > 30 else false end
+              ) source where jsonb_typeof(s)='object'
+              on conflict do nothing;
+            end loop;
+            return new;
+          end $$;
+          
+          -- Backfill only currently available B rounds; expired rounds cannot be recovered.
+          insert into public.bio_round_archive(user_id, session_key, session_when, stages, session)
+          select p.user_id,
+            encode(sha256(convert_to(case when s->>'roundId' ~ '^[0-9a-f]{32}$' then 'B:' || (s->>'roundId') else s::text end,'UTF8')),'hex'),
+            coalesce(s->>'when',''),
+            array(select distinct n::integer from (
+              select x #>> '{}' as n from jsonb_array_elements(case when jsonb_typeof(s->'scope')='array' then s->'scope' else '[]'::jsonb end) x
+              union all select i->>'stage' from jsonb_array_elements(case when jsonb_typeof(s->'items')='array' then s->'items' else '[]'::jsonb end) i
+              union all select s->>'stage'
+            ) q where case when n ~ '^[1-9][0-9]{0,8}$' then n::integer > 30 else false end), s
+          from public.bio_progress p
+          cross join lateral (select coalesce(p.progress#>'{aggregate,learningResults,bookBRounds}',p.progress->'bookBRounds') as rounds) stored
+          cross join lateral jsonb_array_elements(case when jsonb_typeof(rounds)='array' then rounds else '[]'::jsonb end) as b(s)
+          where s->>'book'='B' and case when s->>'stage' ~ '^[1-9][0-9]{0,8}$' then (s->>'stage')::integer > 30 else false end
+          on conflict do nothing;
+          MIGRATION_SQL
+          cat > "${RUNNER_TEMP}/archive-test/supabase/tests/archive-book-b.sql" <<'TEST_SQL'
+          \set ON_ERROR_STOP on
+          BEGIN;
+          CREATE SCHEMA bio_internal;
+          CREATE TABLE public.bio_progress(user_id uuid PRIMARY KEY, progress jsonb NOT NULL);
+          CREATE TABLE public.bio_round_archive(user_id uuid NOT NULL, session_key text NOT NULL, session_when text NOT NULL, stages integer[] NOT NULL, session jsonb NOT NULL, PRIMARY KEY(user_id,session_key));
+          -- Minimal isolated fixture matching the columns/unique key used by the migration.
+          INSERT INTO public.bio_progress VALUES ('00000000-0000-0000-0000-000000000001','{"sessions":[{"stage":1,"when":"2026-12-01","mode":"practice","score":1,"total":2}],"aggregate":{"learningResults":{"bookBRounds":[{"book":"B","stage":401,"roundId":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","when":"2026-12-02","mode":"practice","score":1,"total":2}]}}}');
+          INSERT INTO public.bio_round_archive SELECT user_id,encode(sha256(convert_to(s::text,'UTF8')),'hex'),s->>'when',ARRAY[1],s FROM public.bio_progress CROSS JOIN LATERAL jsonb_array_elements(progress->'sessions') s;
+          \ir ../migrations/20261204221500_archive_book_b_rounds.sql
+          CREATE TRIGGER archive_rounds AFTER INSERT OR UPDATE ON public.bio_progress FOR EACH ROW EXECUTE FUNCTION bio_internal.archive_rounds();
+          DO $$ BEGIN
+           IF (SELECT count(*) FROM public.bio_round_archive WHERE stages=ARRAY[401])<>1 THEN RAISE EXCEPTION 'Backfill failed'; END IF;
+           IF (SELECT count(*) FROM public.bio_round_archive WHERE stages=ARRAY[1])<>1 THEN RAISE EXCEPTION 'A changed'; END IF;
+           RAISE NOTICE 'PASS backfill and A preservation';
+          END $$;
+          UPDATE public.bio_progress SET progress='{"sessions":[],"aggregate":{"learningResults":{"bookBRounds":[{"book":"B","stage":402,"roundId":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb","when":"2026-12-03","mode":"knowledge","knowledgeCompleted":true,"knowledgePassed":true,"score":3,"total":3},{"book":"B","stage":401,"roundId":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","when":"2026-12-02","mode":"practice","score":1,"total":2,"scope":[401]}]}}}';
+          UPDATE public.bio_progress SET progress='{"sessions":[],"aggregate":{"learningResults":{"bookBRounds":[]}}}';
+          DO $$ BEGIN
+           IF (SELECT count(*) FROM public.bio_round_archive)<>3 THEN RAISE EXCEPTION 'Deduplication/history failed'; END IF;
+           IF NOT EXISTS(SELECT 1 FROM public.bio_round_archive WHERE stages=ARRAY[402] AND session->>'knowledgePassed'='true') THEN RAISE EXCEPTION 'Knowledge status lost'; END IF;
+           RAISE NOTICE 'PASS deduplication, historical retention, knowledge status';
+          END $$;
+          INSERT INTO public.bio_progress VALUES ('00000000-0000-0000-0000-000000000002','{"bookBRounds":[{"book":"B","stage":501,"roundId":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","mode":"practice","score":2,"total":2},{"book":"B","stage":"bad"},{"book":"A","stage":401},{"book":"B","stage":1}]}');
+          DO $$ BEGIN
+           IF (SELECT count(*) FROM public.bio_round_archive WHERE user_id='00000000-0000-0000-0000-000000000002')<>1 THEN RAISE EXCEPTION 'Malformed rows or cross-user ID collision'; END IF;
+           IF NOT EXISTS(SELECT 1 FROM public.bio_round_archive WHERE stages=ARRAY[501]) THEN RAISE EXCEPTION 'Future stage failed'; END IF;
+           RAISE NOTICE 'PASS legacy storage, future stages, invalid input, user-scoped keys';
+          END $$;
+          \ir ../migrations/20261204221500_archive_book_b_rounds.sql
+          DO $$ BEGIN
+           IF (SELECT count(*) FROM public.bio_round_archive)<>4 THEN RAISE EXCEPTION 'Migration rerun not idempotent'; END IF;
+           RAISE NOTICE 'PASS migration rerun';
+          END $$;
+          ROLLBACK;
+          TEST_SQL
+          psql -h 127.0.0.1 -U postgres -d archive_test -v ON_ERROR_STOP=1 -c 'select version();'
+          psql -h 127.0.0.1 -U postgres -d archive_test -v ON_ERROR_STOP=1 -f "${RUNNER_TEMP}/archive-test/supabase/tests/archive-book-b.sql"
+          psql -h 127.0.0.1 -U postgres -d archive_test -v ON_ERROR_STOP=1 -c "select to_regclass('public.bio_progress') is null as rolled_back;"
