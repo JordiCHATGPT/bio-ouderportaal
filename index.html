@@ -109,7 +109,7 @@ const MODE_LABEL={theory:"Theorie",knowledge:"Kenniscontrole",practice:"Oefenen"
 const $=id=>document.getElementById(id);let parentToken="",parentEmail="",profiles=[],currentProfile=null,currentData=null,demoMode=false,shareMode=false;
 function fmtTime(ms){const n=Math.max(0,Math.round((Number(ms)||0)/60000));if(n<60)return n+" min";const h=Math.floor(n/60),m=n%60;return m?h+" u "+m+" min":h+" u"}
 function fmtDate(value){if(!value)return"Onbekend";const d=new Date(value);return Number.isNaN(d.getTime())?String(value):new Intl.DateTimeFormat("nl-NL",{day:"numeric",month:"short",year:"numeric"}).format(d)}
-function bookBThemes(p=summaryData()){return arr(p.bookBCatalog)}
+function bookBThemes(p=summaryData()){return arr(p.bookBCatalog).map(theme=>({...theme,parts:arr(theme.parts).filter(part=>/^§[1-6]$/.test(part.label))}))}
 function bookBParts(p=summaryData()){return bookBThemes(p).flatMap(t=>arr(t.parts).map(part=>({...part,name:part.label==="S"?part.title:part.label+" "+part.title,theme:"Thema "+t.number+" · "+t.title,themeNumber:t.number,book:"B"})))}
 function bRounds(stage,p=summaryData()){return arr(p.bookBRounds).filter(s=>s.book==="B"&&(!stage||s.stage===stage||arr(s.scope).includes(stage))).slice().sort((a,b)=>String(b.when).localeCompare(String(a.when)))}
 function bStat(stage,p=summaryData()){return arr(p.bookBParts).find(s=>s.stage===stage)||{}}

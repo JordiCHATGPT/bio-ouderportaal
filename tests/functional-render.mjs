@@ -5,9 +5,9 @@ async function run(source,fixture){
  const checks=[];const check=(name,fn)=>{try{if(!fn())throw Error("assertion failed");checks.push({name,pass:true})}catch(e){checks.push({name,pass:false,error:String(e)})}};
  const api=new Function("document","window","location","fetch",source+"\nreturn {setup:(f)=>{currentProfile=f.profile;demoMode=true;renderDashboard(f,f.profile)},openRoute,route:()=>route,bookBParts,bRounds,bKnowledge,bPercent,localSessions,renderOverviewDetails,loadHistory,summaryData,partInfo};")(document,window,location,fetch);const $=document.getElementById;const screen=()=>$("libraryScreen");const click=(label)=>{const n=walk(screen()).find(n=>n.tagName==="button"&&n.textContent.includes(label));if(!n)throw Error("Missing "+label);n.click();};const theme="Thema 4 · Stevigheid en beweging";api.setup(fixture);api.openRoute({level:"books"});
  check("A/B book selection",()=>screen().textContent.includes("Deel A")&&screen().textContent.includes("Deel B"));
- check("B catalog 27 parts / 6 available",()=>api.bookBParts().length===27&&api.bookBParts().filter(x=>x.stage!==null).length===6);
+ check("B catalog 18 parts / 6 available",()=>api.bookBParts().length===18&&api.bookBParts().filter(x=>x.stage!==null).length===6);
  check("B themes via click",()=>{click("Deel B");return api.route().book==="B"&&screen().textContent.includes("Thema 5")&&screen().textContent.includes("Thema 6")});
- check("B theme 4 and unavailable parts",()=>{click(theme);return screen().textContent.includes("Het skelet")&&screen().textContent.includes("Nog geen lesstof")});
+ check("B theme 4 shows regular material",()=>{click(theme);return screen().textContent.includes("Het skelet")&&!screen().textContent.includes("Nog geen lesstof")});
  check("B paragraph navigation",()=>{click("Het skelet");return api.route().stage===401&&screen().textContent.includes("Checkvragen")&&screen().textContent.includes("50%")});
  check("B knowledge completed and passed",()=>api.bKnowledge(401).passed&&api.bKnowledge(401).completed&&!api.bKnowledge(402).completed);
  check("B latest practice score",()=>api.bPercent(401)===50&&api.bPercent(402)===null);
