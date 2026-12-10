@@ -41,7 +41,7 @@ try {
    await row('Deel A').click();await row('Thema 1').click();await row('Organismen').click();assert.match(await screen.innerText(),/Leerdoelen/);await shot('03-A-paragraph');
    await page.locator('#breadcrumbs button').first().click();
    await row('Deel B').click();await shot('04-B-themes');
-   await row('Thema 4').click();assert.match(await screen.innerText(),/Nog geen lesstof/);await shot('05-B-parts');
+   await row('Thema 5').click();assert.match(await screen.innerText(),/Nog geen lesstof/);assert.doesNotMatch(await screen.innerText(),/Gehoorschade|Samenhang/);await back();await row('Thema 4').click();assert.doesNotMatch(await screen.innerText(),/Nog geen lesstof|Snurkende buldogs|Blessures/);await shot('05-B-parts');
    await row('Het skelet').click();assert.match(await screen.innerText(),/50%/);await shot('06-B-paragraph');
    for(const [label,key] of [['Checkvragen','checks'],['Oefenrondes','practice'],['Uitdagingen','challenge'],['Herhaling','review'],['Gemaakte fouten','mistakes'],['Historie','history']]){
     await row(label).click();await shot('07-'+key);
