@@ -333,11 +333,11 @@ async function loadInbox(){
  if(!items.length)host.append(make("p","muted","Nog geen aanvragen of berichten."));
  for(const item of items){const row=make("article","management-form");row.style.marginBottom="10px";
  row.append(make("strong","", (item.kind==="access"?"Toegangsaanvraag":"Contactbericht")+" · "+({new:"Nieuw",handled:"Afgehandeld",rejected:"Afgewezen"}[item.state]||"Onbekend")));
- row.append(make("p","muted",new Date(item.created_at).toLocaleString("nl-NL")+" · "+(item.name||"Geen naam")+" · "+item.email));
+ row.append(make("p","muted",new Date(item.created_at).toLocaleString("nl-NL")+" · "+(item.name||"Geen naam")+(item.email?" · "+item.email:" · telefonisch bereikbaar")));
  const msg=make("p","",item.message);msg.style.whiteSpace="pre-wrap";msg.style.overflowWrap="anywhere";row.append(msg);
  const actions=make("div","management-actions");
  function button(label,fn){const b=make("button","btn btn-light",label);b.type="button";b.addEventListener("click",fn);actions.append(b);}
- if(item.kind==="access"&&item.state==="new")button("Account voorbereiden",()=>{$("newName").value=item.name;$("newEmail").value=item.email;$("newPassword").value="";$("newPasswordConfirm").value="";$("newRole").value="student";$("newPassword").focus();$("createAccount").scrollIntoView({block:"start"});$("adminStatus").textContent="Vul het wachtwoord in en maak het account aan. Markeer daarna de aanvraag als afgehandeld."});
+ if(item.kind==="access"&&item.state==="new")button("Account voorbereiden",()=>{const learner=/^Leerling: ([^\r\n]+)\nOuder: /.exec(item.message);$("newName").value=learner?learner[1]:item.name;$("newEmail").value=learner?"":item.email;$("newPassword").value="";$("newPasswordConfirm").value="";$("newRole").value="student";$(learner?"newEmail":"newPassword").focus();$("createAccount").scrollIntoView({block:"start"});$("adminStatus").textContent=learner?"Controleer de aanvraag en vul het eigen inlogadres van de leerling in. Gebruik het contactadres van de ouder alleen voor de ouder.":"Controleer het adres en vul het wachtwoord in. Markeer daarna de aanvraag als afgehandeld."});
  async function state(value){try{await request({action:"adminInboxState",id:item.id,state:value},true);if(token===parentToken)await loadInbox()}catch(e){if(token===parentToken)$("adminStatus").textContent=e.message}}
  if(item.state==="new"){button("Afgehandeld",()=>state("handled"));if(item.kind==="access")button("Afwijzen",()=>state("rejected"))}else button("Heropenen",()=>state("new"));
  row.append(actions);host.append(row);}
