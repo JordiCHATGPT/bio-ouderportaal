@@ -39,7 +39,7 @@
    e.preventDefault();
    if(!token||save.disabled)return;
    const value=el("first").value;
-   if(value.length<12||value!==el("again").value){notice.textContent="Gebruik minimaal 12 tekens en vul twee keer hetzelfde wachtwoord in.";return;}
+   if(value.length<6||value!==el("again").value){notice.textContent="Gebruik minimaal 6 tekens en vul twee keer hetzelfde wachtwoord in.";return;}
    save.disabled=true;notice.textContent="Opslaan…";
    try{
      const r=await call("/user","PUT",{password:value},token);
