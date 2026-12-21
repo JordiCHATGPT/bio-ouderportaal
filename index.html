@@ -134,6 +134,15 @@ body{font-family:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif}
 .sync-time{font-size:11px;color:var(--muted)}.sync-details summary{cursor:pointer;font-size:12px;color:#a12626}.sync-details p{margin:5px 0 0;font-size:12px}.link-sync{grid-column:1/-1}
 .management-note{margin:12px 0 0;color:var(--muted);font-size:12px;line-height:1.5}.monitoring-card{margin-top:16px}.monitoring-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}.monitoring-row{display:grid;gap:10px;padding:12px;background:#f7f9f7;border:1px solid var(--line);border-radius:8px}.monitoring-row .sync-indicator{background:#fff}.monitoring-row .link-person-details strong{font-size:14px}
 :root{--forest:#21482d;--forest2:#285c39;--leaf:#3d6343;--paper:#f5f8f2;--ink:#1a291f;--muted:#586658;--line:#e4e9e1}
+@media(max-width:640px){
+ .dashboard-detail-grid,.columns{grid-template-columns:minmax(0,1fr)}
+ .page-head,.section-heading,.hero{flex-wrap:wrap;gap:8px}
+ .page-head>*,.section-heading>*,.metric,.panel,.row-copy,.mini-metric,.tab{min-width:0;max-width:100%;overflow-wrap:anywhere}
+ .portal-sidebar .tab{padding-inline:3px}
+ .approved-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .detail-value,.row-value{white-space:normal;overflow-wrap:anywhere}
+ select{max-width:100%}
+}
 </style></head>
 <body>
 <header class="topbar"><a class="brand" id="portalHome" href="#" aria-label="BIO!logisch ouderportaal – naar hoofdscherm"><span class="brand-mark">BIO!</span><span><span class="brand-name">BIO!logisch</span><span class="brand-sub">Ouderportaal</span></span></a><div class="accountbar" id="accountbar" hidden><span class="identity"><span class="online-dot" aria-hidden="true"></span><span class="identity-copy"><span>Ingelogd als <strong id="accountName">Ouderaccount</strong></span><span class="identity-email" id="accountEmail"></span></span></span><button class="btn btn-light" id="openAccountManagement" type="button" hidden>Gebruikersbeheer</button><button class="btn btn-light" id="logout" type="button">Uitloggen</button></div></header>
