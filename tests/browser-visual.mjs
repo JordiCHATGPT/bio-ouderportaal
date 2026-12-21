@@ -19,6 +19,12 @@ try {
   await context.route('**/*',async route=>{
    const req=route.request();
    if(req.url().startsWith(url+'/'))return route.continue();
+   if(req.url().endsWith('/auth/v1/recover')){
+    const headers={'access-control-allow-origin':url,'access-control-allow-headers':'apikey,content-type','access-control-allow-methods':'POST, OPTIONS'};
+    if(req.method()==='OPTIONS')return route.fulfill({status:204,headers});
+    assert.deepEqual(req.postDataJSON(),{email:'test@example.invalid'});
+    return route.fulfill({status:200,json:{},headers});
+   }
    if(!req.url().endsWith('/functions/v1/bio-progress-share'))return route.abort();
    const headers={'access-control-allow-origin':url,'access-control-allow-headers':'content-type, authorization','access-control-allow-methods':'POST, OPTIONS'};
    if(req.method()==='OPTIONS')return route.fulfill({status:204,headers});
@@ -32,9 +38,11 @@ try {
   page.setDefaultTimeout(5000);const screen=page.locator('#libraryScreen');
   const row=label=>screen.locator('button.library-row').filter({hasText:label}).first();
   const back=()=>screen.locator('button.back-link').click();
-  async function shot(label){await page.screenshot({path:'test-screenshots/'+name+'-'+label+'.png',fullPage:true});const size=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:innerWidth}));assert.ok(size.scroll<=size.width+1,label+' horizontal overflow '+JSON.stringify(size));}
+  async function shot(label){await page.screenshot({path:'test-screenshots/'+name+'-'+label+'.png',fullPage:true});const size=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:innerWidth,overflow:[...document.querySelectorAll("body *")].filter(e=>e.getBoundingClientRect().right>innerWidth+1).slice(0,6).map(e=>e.className||e.id||e.tagName)}));assert.ok(size.scroll<=size.width+1,label+' horizontal overflow '+JSON.stringify(size));}
   try{
-   await page.goto(url);await page.locator('#email').fill('test@example.invalid');await page.locator('#password').fill('synthetic-password');await page.locator('#loginForm button[type=submit]').click();
+   await page.goto(url);await page.locator('#email').fill('test@example.invalid');await page.locator('#recover').click();
+   await page.getByText(/ontvang je een herstellink/).waitFor();
+   await page.locator('#password').fill('synthetic-password');await page.locator('#loginForm button[type=submit]').click();
    await page.locator('#profiles button').first().click();await page.locator('#dashboard').waitFor({state:'visible'});
    await shot('01-overview');
    await page.locator('[data-tab=library]').click();await shot('02-books');
